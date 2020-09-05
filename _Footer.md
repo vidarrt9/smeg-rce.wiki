@@ -1,0 +1,2 @@
+[<img src="images/cc-zero.svg" width="48" alt="License: CC0-1.0" />](https://creativecommons.org/publicdomain/zero/1.0/) The contents of this Wiki are dedicated to the public domain. For jurisdictions which do not allow public domain dedications or don't know public domain, content can be assumed to be licensed under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).  
+Note: for this (Wiki) repository I will also use forced pushes. If you ever encounter any inconsistencies, make sure to `git reset` to the upstream version.
