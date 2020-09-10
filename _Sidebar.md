@@ -1,4 +1,5 @@
 * [Firmware](Firmware)
+    * [SMEG+I 5.43.A.R2](SMEG+I_5.43.A.R2)
     * [VxWorks](VxWorks)
 * [Hardware](Hardware)
     * [Removal from car](Removal-from-car)
