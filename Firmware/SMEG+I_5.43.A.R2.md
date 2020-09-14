@@ -99,3 +99,22 @@ This is our primary target.
         * Extract fields 1 and 3, using a blank space as field separator
         * Switching position of the two fields and adding `0x` to the address
         * Piping that all into a file named `.map` instead of `.txt`
+
+#### Components identified in VxWorks image
+
+* OpenSSL 0.9.8l 5 Nov 2009
+    * [CVE list #1](https://www.openssl.org/news/vulnerabilities-0.9.8.html)
+    * [CVE list #2](https://www.cvedetails.com/vulnerability-list/vendor_id-217/product_id-383/version_id-85581/Openssl-Openssl-0.9.8l.html)
+    * We built the shared object on Ubuntu 14.04 with GCC 4.8.4 to get the symbol names and where they'd end up (obviously neither the addresses nor the opcodes would help for the VxWorks image):
+      ```
+      cd; rm -rf openssl-0.9.8l; tar -xf openssl-0.9.8l.tar.gz; cd ~/openssl-0.9.8l
+      env CFLAGS=-m64 ./config no-asm shared --prefix=/usr/local --openssldir=/usr/local/openssl
+      make
+      make test
+      make install
+      strip --strip-unneeded lib*.so
+      nm --defined -D lib*.so
+      ```
+* Zlib 1.2.3:
+    * deflate 1.2.3 Copyright 1995-2005 Jean-loup Gailly
+    * inflate 1.2.3 Copyright 1995-2005 Mark Adler
