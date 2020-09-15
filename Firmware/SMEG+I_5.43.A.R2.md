@@ -116,5 +116,8 @@ This is our primary target.
       nm --defined -D lib*.so
       ```
 * Zlib 1.2.3:
+    * No CVEs of value to us seem to exist
     * deflate 1.2.3 Copyright 1995-2005 Jean-loup Gailly
     * inflate 1.2.3 Copyright 1995-2005 Mark Adler
+* _Likely_ some version of the Dinkumware C/C++ runtime library  
+  This may actually be the default in VxWorks and we probably don't care either way

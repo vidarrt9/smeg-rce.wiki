@@ -6,3 +6,10 @@
     * [UART](UART)
     * [MOST](MOST)
 * [Terminology/Glossary](Glossary)
+* [To Do List](TODO)
+* Links:
+    * [Project](https://github.com/vidarrt9/smeg-rce)
+    * [Car Hacker's Handbook](http://opengarages.org/handbook/ebook/)
+    * [SMEG\_PLUS](https://github.com/bousqi/SMEG_PLUS)
+    * [smeg-plus\_key](https://github.com/bousqi/smeg-plus_key)
+    * [PSA CAN bus RE](https://github.com/prototux/PSA-CANbus-reverse-engineering)
